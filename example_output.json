@@ -1,0 +1,171 @@
+[
+  {
+    "basic_info": {
+      "file_name": "example_tvz_game1.SC2Replay",
+      "game_length": "0:14:23",
+      "game_length_seconds": 863,
+      "map_name": "Goldenaura LE",
+      "game_date": "2024-11-15T14:30:00",
+      "players": [
+        {
+          "name": "Maru",
+          "race": "Terran",
+          "result": "Win"
+        },
+        {
+          "name": "Dark",
+          "race": "Zerg",
+          "result": "Loss"
+        }
+      ],
+      "winner": "Maru",
+      "matchup": "TvZ"
+    },
+    "worker_counts": {
+      "Maru": {
+        "4min": 44,
+        "6min": 58,
+        "8min": 66
+      },
+      "Dark": {
+        "4min": 46,
+        "6min": 66,
+        "8min": 75
+      }
+    },
+    "expansion_timings": {
+      "Maru": {
+        "first_expansion": "03:45"
+      },
+      "Dark": {
+        "first_expansion": "02:15"
+      }
+    },
+    "tech_timings": {
+      "Maru": {
+        "Barracks": "01:12",
+        "Factory": "03:30",
+        "Starport": "05:45",
+        "EngineeringBay": "04:20"
+      },
+      "Dark": {
+        "SpawningPool": "01:45",
+        "RoachWarren": "04:10",
+        "Spire": "06:30"
+      }
+    }
+  },
+  {
+    "basic_info": {
+      "file_name": "example_tvz_game2.SC2Replay",
+      "game_length": "0:11:42",
+      "game_length_seconds": 702,
+      "map_name": "Crimson Court LE",
+      "game_date": "2024-11-16T10:15:00",
+      "players": [
+        {
+          "name": "Cure",
+          "race": "Terran",
+          "result": "Loss"
+        },
+        {
+          "name": "Rogue",
+          "race": "Zerg",
+          "result": "Win"
+        }
+      ],
+      "winner": "Rogue",
+      "matchup": "TvZ"
+    },
+    "worker_counts": {
+      "Cure": {
+        "4min": 42,
+        "6min": 54,
+        "8min": 62
+      },
+      "Rogue": {
+        "4min": 44,
+        "6min": 64,
+        "8min": 78
+      }
+    },
+    "expansion_timings": {
+      "Cure": {
+        "first_expansion": "03:30"
+      },
+      "Rogue": {
+        "first_expansion": "02:00"
+      }
+    },
+    "tech_timings": {
+      "Cure": {
+        "Barracks": "01:15",
+        "Factory": "03:45",
+        "Starport": "05:20"
+      },
+      "Rogue": {
+        "SpawningPool": "01:38",
+        "RoachWarren": "03:50",
+        "HydraliskDen": "05:15"
+      }
+    }
+  },
+  {
+    "basic_info": {
+      "file_name": "example_tvz_game3.SC2Replay",
+      "game_length": "0:18:56",
+      "game_length_seconds": 1136,
+      "map_name": "Dynasty LE",
+      "game_date": "2024-11-17T16:45:00",
+      "players": [
+        {
+          "name": "Byun",
+          "race": "Terran",
+          "result": "Win"
+        },
+        {
+          "name": "Serral",
+          "race": "Zerg",
+          "result": "Loss"
+        }
+      ],
+      "winner": "Byun",
+      "matchup": "TvZ"
+    },
+    "worker_counts": {
+      "Byun": {
+        "4min": 46,
+        "6min": 60,
+        "8min": 70
+      },
+      "Serral": {
+        "4min": 48,
+        "6min": 68,
+        "8min": 80
+      }
+    },
+    "expansion_timings": {
+      "Byun": {
+        "first_expansion": "04:00"
+      },
+      "Serral": {
+        "first_expansion": "02:30"
+      }
+    },
+    "tech_timings": {
+      "Byun": {
+        "Barracks": "01:10",
+        "Factory": "03:15",
+        "Starport": "05:00",
+        "EngineeringBay": "04:45",
+        "Armory": "07:20"
+      },
+      "Serral": {
+        "SpawningPool": "01:42",
+        "RoachWarren": "04:20",
+        "InfestationPit": "06:45",
+        "Spire": "07:30"
+      }
+    }
+  }
+]
